@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Prevent OpenAI's model-training crawler
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://noticed.theconvrsionroom.com/sitemap.xml
